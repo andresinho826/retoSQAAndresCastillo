@@ -87,6 +87,7 @@ src/
 
 * Se utiliza el patrón de diseño **Page Object Model (POM)** para mantener el código limpio y reutilizable.
 * Las clases están organizadas por escenario para mantener claridad entre diferentes flujos del `DatePicker`.
+* Por temas de tiempo de entrega de la prueba no alcance a llevar a cabo todas la buenas practicas en el codigo, para poder entregarlo de manera oportuna.
 
 ---
 
