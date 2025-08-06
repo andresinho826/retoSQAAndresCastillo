@@ -2,39 +2,99 @@
 
 
 
-La estructura del directorio:
+# 🧪 Proyecto de Automatización: Selector de Fecha (Date Picker) con Selenium WebDriver
 
+Este repositorio contiene un conjunto de pruebas automatizadas escritas en **Java** utilizando **Selenium WebDriver**. Las pruebas están diseñadas para validar el funcionamiento de componentes de selección de fecha (`DatePicker`) en una aplicación web.
 
+---
 
-src
-├── main
-│   └── java
-└── test
-    └── java
-        └── co
-            └── sqa
-                └── datepicker
-                            └── DataPickerScenerio01.java
-                                DataPickerScenerio02.java
-                                DataPickerScenerio03.java
+## 📁 Estructura del Proyecto
 
+```plaintext
+src/
+├── main/
+│   └── java/                     # Código fuente de la aplicación (vacío en este proyecto)
+└── test/
+    └── java/
+        └── co/
+            └── sqa/
+                └── datepicker/
+                    ├── DataPickerScenerio01.java
+                    ├── DataPickerScenerio02.java
+                    └── DataPickerScenerio03.java
+````
 
-Explicación de la estructura:
+---
 
+## 📄 Explicación de la estructura
 
-src/: Esta es la carpeta raíz del código fuente del proyecto.
+* `src/`
+  Carpeta raíz del código fuente del proyecto.
 
-main/: Contiene el código fuente de la aplicación principal. En un proyecto de automatización de pruebas, esta carpeta a menudo queda vacía si no hay lógica de aplicación que deba ser probada.
+* `main/java/`
+  Carpeta destinada al código fuente principal. En este caso, no se utiliza ya que el enfoque está en pruebas automatizadas.
 
-test/: Aquí se almacena todo el código relacionado con las pruebas.
+* `test/java/`
+  Contiene todo el código relacionado con las pruebas.
 
-java/: Dentro de test, esta carpeta es donde se colocan los archivos de las pruebas escritos en Java.
+* `co.sqa.datepicker/`
+  Paquete Java que agrupa las clases de prueba relacionadas con la funcionalidad de selección de fecha.
 
-co/sqa/datepicker: Esta es la estructura de paquetes de Java para organizar las clases de prueba. co/sqa es un nombre de paquete.
+* **DataPickerScenerio01.java**
+  Clase que contiene pruebas automatizadas con Selenium para validar la interacción con un `DatePicker` (escenario 01).
 
-DataPickerScenerio01.java: Este es el archivo que contiene la clase de prueba de Selenium. Aquí se encuentra toda la lógica para automatizar el proceso en la página web.
- DataPickerScenerio02.java: Este es el archivo que contiene la clase de prueba de Selenium. Aquí se encuentra toda la lógica para automatizar el proceso en la página web.
- DataPickerScenerio03.java: Este es el archivo que contiene la clase de prueba de Selenium. Aquí se encuentra toda la lógica para automatizar el proceso en la página web.
+* **DataPickerScenerio02.java**
+  Similar al escenario 01, pero probando diferentes flujos o variaciones del calendario web.
+
+* **DataPickerScenerio03.java**
+  Otro conjunto de pruebas para validar comportamientos adicionales del selector de fechas.
+
+---
+
+## 🛠️ Tecnologías utilizadas
+
+* Java 8+
+* Selenium WebDriver
+* WebDriverManager
+* TestNG (opcional)
+* Maven
+
+---
+
+## 🚀 Cómo ejecutar las pruebas
+
+1. Clona este repositorio:
+
+   ```bash
+   git clone https://github.com/andresinho826/retoSQAAndresCastillo.git
+   ```
+
+2. Entra al proyecto:
+
+   ```bash
+   cd retoSQAAndresCastillo
+   ```
+
+3. Ejecuta las pruebas:
+
+   ```bash
+   mvn clean test
+   ```
+
+---
+
+## 📌 Notas adicionales
+
+* Se utiliza el patrón de diseño **Page Object Model (POM)** para mantener el código limpio y reutilizable.
+* Las clases están organizadas por escenario para mantener claridad entre diferentes flujos del `DatePicker`.
+
+---
+
+## 👨‍💻 Autor
+
+**Andrés Castillo**
+[GitHub](https://github.com/andresinho826)
+
 
                               
                 
